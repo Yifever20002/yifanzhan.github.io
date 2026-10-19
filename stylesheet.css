@@ -134,6 +134,14 @@ span.highlight {
   background-color: #ffffd0;
 }
 
+.publications > tbody > tr:nth-child(odd) {
+  background-color: #ffffd0;
+}
+
+.publications > tbody > tr:nth-child(even) {
+  background-color: #ffffff;
+}
+
 .colored-box {
     color: black;
     padding: 20px;
