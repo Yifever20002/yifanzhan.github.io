@@ -46,7 +46,7 @@
               <td style="padding:16px;width:100%;vertical-align:middle">
                 <h2>Research</h2>
                 <p>
-                  I conduct research on computer vision and computer graphics, with a particular focus on 3D vision. My research interests primarily involve neural rendering, human avatars, and video generation. Currently, I am working on real-time, interactive world models for autonomous driving and gaming.
+                  I conduct research on computer vision and computer graphics, with a particular focus on 3D vision. My research interests primarily involve neural rendering, human avatars, and video generation. I currently work on video world models and agentic code world models for autonomous driving and gaming.
                 </p>
               </td>
             </tr>
@@ -57,10 +57,11 @@
               <td style="padding:16px;width:100%;vertical-align:middle">
                 <h2>News</h2>
                 <p>
-                  <em>2026.10</em> &nbsp; One paper is accepted by ACM MM Asia 2026! &#128293;<br>
-                  <em>2026.07</em> &nbsp; Our technical report <a href="https://alaya-lab.github.io/AlayaWorld/">AlayaWorld</a> is released!<br>
-                  <em>2026.07</em> &nbsp; Two papers are accepted by ACM MM 2026!<br>
-                  <em>2026.06</em> &nbsp; One paper (CompoSIA) is accepted by ECCV 2026!<br>
+                  <em>2026.12</em> &nbsp; <a href="https://alaya-lab.github.io/WorldSculpt/">WorldSculpt</a> and <a href="https://evoke-world.github.io/Evoke/">Alaya-EVOKE</a> have been accepted to ICLR 2027! &#128293;<br>
+                  <em>2026.10</em> &nbsp; <a href="https://arxiv.org/abs/2606.21033" title="MoECodec: Image Compression for Joint Human and Machine Perception via Mixture-of-Experts">MoECodec</a> has been accepted to ACM MM Asia 2026!<br>
+                  <em>2026.07</em> &nbsp; <a href="https://alaya-lab.github.io/AlayaWorld/" title="AlayaWorld: Long-Horizon and Playable Video World Generation">AlayaWorld</a> is now available!<br>
+                  <em>2026.07</em> &nbsp; <a href="https://arxiv.org/abs/2607.29684" title="3DarkFusion: Toward Robust and 3D-Aware RGB-NIR Imaging in the Dark">3DarkFusion</a> and <a href="https://arxiv.org/pdf/2505.20255" title="AniCrafter: Customizing Realistic Human-Centric Animation via Avatar-Background Conditioning in Video Diffusion Models">AniCrafter</a> have been accepted to ACM MM 2026!<br>
+                  <em>2026.06</em> &nbsp; <a href="https://yifever20002.github.io/CompoSIA/" title="Composing Driving Worlds through Disentangled Control for Adversarial Scenario Generation">CompoSIA</a> has been accepted to ECCV 2026!<br>
                 </p>
               </td>
             </tr>
@@ -115,7 +116,7 @@
         <br>
         <a href="https://arxiv.org/abs/2607.06291">Paper</a>
         /
-        <a href="https://arxiv.org/abs/2607.18367">Full Tech Report</a>
+        <a href="https://arxiv.org/abs/2608.13492">Full Tech Report</a>
         /
         <a href="https://alaya-lab.github.io/AlayaWorld/">Project</a>
         /
@@ -343,6 +344,120 @@
 
     <tr>
       <td style="padding:16px;width:20%;vertical-align:middle">
+        <img src="images/worldsculpt.webp" width="160" alt="WorldSculpt teaser showing cluttered scenes reconstructed as individual object meshes" loading="lazy">
+      </td>
+      <td style="padding:8px;width:80%;vertical-align:middle">
+        WorldSculpt: Generating Compositional Worlds from Grounded Videos
+        <br>
+        <a href="https://myniuuu.github.io/">Muyao Niu</a>,
+        Jixuan He,
+        Ruihan Yu,
+        Lian Fu,
+        Yonghao Yu,
+        Zheng-Hui Huang,
+        <strong style="color:red;">Yifan Zhan</strong>,
+        Fengbo Lan,
+        Yongtao Ge,
+        <a href="https://www.ai.u-tokyo.ac.jp/ja/members/yqzheng">Yinqiang Zheng</a>,
+        Kaipeng Zhang,
+        Zhixiang Wang
+        <br>
+        <em>ICLR</em>, 2027
+        <br>
+        <a href="https://arxiv.org/abs/2609.05416">Paper</a>
+        /
+        <a href="https://github.com/AlayaLab/WorldSculpt">Code</a>
+        /
+        <a href="https://alaya-lab.github.io/WorldSculpt/">Project</a>
+        <p>
+          WorldSculpt turns grounded videos into complex 3D scenes composed of individually editable object meshes.
+        </p>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:16px;width:20%;vertical-align:middle">
+        <img src="images/alaya-evoke.png" width="160" alt="Alaya-EVOKE teaser showing two-hour world generation across diverse scenes" loading="lazy">
+      </td>
+      <td style="padding:8px;width:80%;vertical-align:middle">
+        Alaya-EVOKE: From Linear-Scaling Supervision to Endless World
+        <br>
+        Yuanyang Yin*,
+        Gongxuan Wang*,
+        <strong style="color:red;">Yifan Zhan</strong>,
+        Chuanhao Li,
+        Kaipeng Zhang,
+        Feng Zhao
+        <br>
+        <em>ICLR</em>, 2027
+        <br>
+        <a href="https://arxiv.org/abs/2608.13546">Paper</a>
+        /
+        <a href="https://github.com/AlayaLab/Evoke">Code</a>
+        /
+        <a href="https://evoke-world.github.io/Evoke/">Project</a>
+        <p>
+          Alaya-EVOKE enables long-horizon interactive world generation with persistent spatial memory and three-step inference.
+        </p>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:16px;width:20%;vertical-align:middle">
+        <img src="images/tokenbrush.jpg" width="160" alt="TokenBrush renders the same avatar in anime, ink wash, oil painting, and claymation styles" loading="lazy">
+      </td>
+      <td style="padding:8px;width:80%;vertical-align:middle">
+        TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation
+        <br>
+        <a href="https://zezeaaa.github.io/">Wangze Xu</a>,
+        <strong style="color:red;">Yifan Zhan</strong>,
+        <a href="https://yifei-liu.com/">Yifei Liu</a>,
+        <a href="https://storymy.github.io/">Junfeng Lyu</a>,
+        Xingye Hu,
+        <a href="https://scholar.google.com/citations?user=gtfbzYwAAAAJ&amp;hl=en">Imari Sato</a>,
+        <a href="https://zzh-tech.github.io/">Zhihang Zhong</a>
+        <br>
+        <em>arXiv</em>, 2026
+        <br>
+        <a href="https://arxiv.org/abs/2612.13194">Paper</a>
+        /
+        <a href="https://visionary-laboratory.github.io/TokenBrush/">Project</a>
+        <p>
+          TokenBrush stylizes a 3D Gaussian avatar in a single pass. It preserves the person's identity and lets users mix styles or apply them to individual regions.
+        </p>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:16px;width:20%;vertical-align:middle">
+        <img src="images/worldbridge.webp" width="160" alt="WorldBridge connects scattered reference images into 3D scenes with controllable layouts and camera paths" loading="lazy">
+      </td>
+      <td style="padding:8px;width:80%;vertical-align:middle">
+        WorldBridge: Bridging Scattered Views for Coherent 3D World Generation
+        <br>
+        <a href="https://davidyan2001.github.io/">Weilong Yan</a>,
+        <a href="https://scholar.google.com/citations?user=Gn0lRNsAAAAJ">Jingyu Hu</a>,
+        Hongli Xu,
+        <strong style="color:red;">Yifan Zhan</strong>,
+        <a href="https://bb12346.github.io/">Beibei Lin</a>,
+        <a href="https://aawangas.github.io/">Anbang Wang</a>,
+        <a href="https://chelsielei.github.io/">Qinqian Lei</a>,
+        <a href="https://cs.stanford.edu/~jingweih/">Jingwei Huang</a>,
+        <a href="https://tanrobby.github.io/index.html">Robby T. Tan</a>
+        <br>
+        <em>arXiv</em>, 2026
+        <br>
+        <a href="https://arxiv.org/abs/2611.34079">Paper</a>
+        /
+        <a href="https://davidyan2001.github.io/WorldBridge/">Project</a>
+        <p>
+          WorldBridge turns images with little or no overlap into a continuous 3D world by generating the spaces between viewpoints along a chosen camera path.
+        </p>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:16px;width:20%;vertical-align:middle">
         <img src="images/allinone.png" width="160" alt="Image reconstruction, semantic segmentation, human parsing, saliency detection, and surface normal estimation" loading="lazy">
       </td>
       <td style="padding:8px;width:80%;vertical-align:middle">
@@ -464,66 +579,6 @@
         <a href="https://arxiv.org/abs/2609.35658">Paper</a>
         <p>
           MEOW reconstructs 3D scenes from mixed perspective, fisheye, and panoramic images in one forward pass without camera calibration.
-        </p>
-      </td>
-    </tr>
-
-    <tr>
-      <td style="padding:16px;width:20%;vertical-align:middle">
-        <img src="images/worldsculpt.webp" width="160" alt="WorldSculpt teaser showing cluttered scenes reconstructed as individual object meshes" loading="lazy">
-      </td>
-      <td style="padding:8px;width:80%;vertical-align:middle">
-        WorldSculpt: Generating Compositional Worlds from Grounded Videos
-        <br>
-        <a href="https://myniuuu.github.io/">Muyao Niu</a>,
-        Jixuan He,
-        Ruihan Yu,
-        Lian Fu,
-        Yonghao Yu,
-        Zheng-Hui Huang,
-        <strong style="color:red;">Yifan Zhan</strong>,
-        Fengbo Lan,
-        Yongtao Ge,
-        <a href="https://www.ai.u-tokyo.ac.jp/ja/members/yqzheng">Yinqiang Zheng</a>,
-        Kaipeng Zhang,
-        Zhixiang Wang
-        <br>
-        <em>arXiv</em>, 2026
-        <br>
-        <a href="https://arxiv.org/abs/2609.05416">Paper</a>
-        /
-        <a href="https://github.com/AlayaLab/WorldSculpt">Code</a>
-        /
-        <a href="https://alaya-lab.github.io/WorldSculpt/">Project</a>
-        <p>
-          WorldSculpt turns grounded videos into complex 3D scenes composed of individually editable object meshes.
-        </p>
-      </td>
-    </tr>
-
-    <tr>
-      <td style="padding:16px;width:20%;vertical-align:middle">
-        <img src="images/alaya-evoke.png" width="160" alt="Alaya-EVOKE teaser showing two-hour world generation across diverse scenes" loading="lazy">
-      </td>
-      <td style="padding:8px;width:80%;vertical-align:middle">
-        Alaya-EVOKE: From Linear-Scaling Supervision to Endless World
-        <br>
-        Yuanyang Yin*,
-        Gongxuan Wang*,
-        <strong style="color:red;">Yifan Zhan</strong>,
-        Chuanhao Li,
-        Kaipeng Zhang,
-        Feng Zhao
-        <br>
-        <em>arXiv</em>, 2026
-        <br>
-        <a href="https://arxiv.org/abs/2608.13546">Paper</a>
-        /
-        <a href="https://github.com/AlayaLab/Evoke">Code</a>
-        /
-        <a href="https://evoke-world.github.io/Evoke/">Project</a>
-        <p>
-          Alaya-EVOKE enables long-horizon interactive world generation with persistent spatial memory and three-step inference.
         </p>
       </td>
     </tr>
@@ -878,6 +933,7 @@
             <td style="padding:20px;width:100%;vertical-align:middle">
               <h2>Awards/Scholarships</h2>
               <p>
+                Intern, <a href="https://join.qq.com/qingyun.html">Tencent Qingyun Program (青云计划)</a> <br>
                 <a href="https://spring-gx.adm.s.u-tokyo.ac.jp/en/boost/">BOOST NAIS Special Research Scholarship</a> (6 students in Japan), The University of Tokyo, <em>2024.10 - 2027.09</em> <br>
                 1st Place, ECCV 2024 GigaRendering Challenge, <em>2024.10</em> <br>
                 JASSO Scholarship, <em>2022.10 - 2023.04</em> <br>
@@ -889,9 +945,19 @@
 
 
 
+<script>
+  // Request the image only if the interactive map fails, so a visit is not counted twice.
+  function loadVisitorMapImage(widget) {
+    const map = new Image(300);
+    map.alt = 'Map of recent visitors';
+    map.style.maxWidth = '100%';
+    map.onload = () => widget.replaceWith(map);
+    map.onerror = () => { widget.parentElement.hidden = true; };
+    map.src = widget.src.replace('/map_v2.js', '/map.png');
+  }
+</script>
 <div style="width:300px;max-width:100%;margin:20px auto;text-align:center;">
-  <script async id="clustrmaps" src="https://mapmyvisitors.com/map_v2.js?cl=ffffff&amp;w=300&amp;t=tt&amp;d=VpDXPISRwUm2oRAYP0ahu1lLqUnHqh03m40uPpsCXKA" onerror="document.getElementById('visitor-stats-unavailable').hidden = false;"></script>
-  <p id="visitor-stats-unavailable" hidden style="font-size:12px;color:#777;">Visitor statistics are temporarily unavailable.</p>
+  <script async id="clustrmaps" src="https://mapmyvisitors.com/map_v2.js?cl=ffffff&amp;w=300&amp;t=tt&amp;d=VpDXPISRwUm2oRAYP0ahu1lLqUnHqh03m40uPpsCXKA" onerror="loadVisitorMapImage(this)"></script>
 </div>
 
                 </p>
